@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title> cruds</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+ <div class="CrudProject">
+    <div class="header">
+       <h2>Cruds</h2>
+       <p>product management system</p>
+    </div>
+    <div class="inPuts">
+      <input placeholder="title" type="text" id="title">
+      <div class="price">
+        <input onkeyup="getTotal()" type="number" name="" id="price">
+        <input  onkeyup="getTotal()" type="number" name="" id="taxes">
+        <input onkeyup="getTotal()" type="number" name="" id="ads">
+        <input  onkeyup="getTotal()" type="number" name="" id="discount">
+        <small id="total">  </small>
+      </div>
+        <input placeholder="count" type="text" name="" id="count">
+        <input  placeholder="category" type="text" name="" id="category">
+        <button   id="create">Create</button>
+
+    </div>
+    <div class="outPuts">
+      <div class="searchBlock">
+        <input onkeyup="searchData(this.value)" placeholder="Search" type="text" name="" id="search">
+        <div class="btnSearch">
+          <button onclick="getSearchMood(this.id)" id="searchTitle">Search By Title</button>
+          <button onclick="getSearchMood(this.id)"id="searchCategory">Search By Gategory</button>
+          
+        </div>
+
+
+      </div>
+    <div id="deleteAll">
+     
+        
+
+    </div>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>title</th>
+          <th>price</th>
+          <th>taxes</th>
+          <th>ads</th>
+          <th>discount</th>
+          <th>Total</th>
+          <th>category</th>
+          <th>update</th>
+          <th>delete</th>
+        </tr>
+        <tbody id="tbody">
+         
+          
+         
+          
+        </tbody>
+      </table>
+
+
+    </div>
+    
+
+
+
+
+ </div>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
